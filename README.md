@@ -1,6 +1,6 @@
-# Right without listening: code and results
+# Shortcut learning in heart sound classification: the need for sound-free baselines
 
-Code for the paper "Right without listening: how much of heart sound classification performance comes from recording position and patient details?"
+Code for the paper "Shortcut learning in heart sound classification: the need for sound-free baselines"
 
 ## Data (download these yourself)
 
