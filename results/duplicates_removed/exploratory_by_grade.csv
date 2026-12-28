@@ -1,0 +1,9 @@
+,,recordings with a leak,AUROC
+Age and sex,Grade 1,44.0,0.6331097254807094
+Age and sex,Grade 2 or higher,18.0,0.78503614914766
+14 simple measurements,Grade 1,44.0,0.40762315482892253
+14 simple measurements,Grade 2 or higher,18.0,0.3892318792176891
+YAMNet,Grade 1,44.0,0.49518375913760315
+YAMNet,Grade 2 or higher,18.0,0.4619818724262409
+"YAMNet, 4x faster",Grade 1,44.0,0.45311797034866985
+"YAMNet, 4x faster",Grade 2 or higher,18.0,0.3712453278831296

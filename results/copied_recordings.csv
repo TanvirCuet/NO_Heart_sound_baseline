@@ -1,0 +1,18 @@
+files,labels,grades,patients
+E_H_52_T.wav = E_H_53_T.wav,TR / TR,0 / 1,2
+E_H_71_P.wav = E_H_74_P.wav,N / N,none / none,2
+E_H_71_M.wav = E_H_74_M.wav,MR / MR,1 / 1,2
+E_H_54_T.wav = E_H_55_T.wav,TR / TR,1 / 1,2
+E_H_52_A.wav = E_H_53_A.wav,N / TR,none / 0,2
+E_H_52_P.wav = E_H_53_P.wav,N / N,none / none,2
+E_H_71_T.wav = E_H_74_T.wav,TR / TR,1 / 1,2
+E_H_85_M.wav = E_H_86_M.wav,MR / MR,3 / 0,2
+E_H_85_P.wav = E_H_86_P.wav,N / N,none / none,2
+E_H_85_A.wav = E_H_86_A.wav,AR / N,1 / none,2
+E_H_52_M.wav = E_H_53_M.wav,MR / MR,1 / 1,2
+E_H_54_P.wav = E_H_55_P.wav,N / N,none / none,2
+E_H_85_T.wav = E_H_86_T.wav,TR / TR,2 / 0,2
+E_H_56_T.wav = E_H_59_T.wav,N / TR,none / 2,2
+E_H_54_M.wav = E_H_55_M.wav,MR / MR,0 / 1,2
+E_H_98_M.wav = E_H_98_T.wav,MR / TR,1 / 0,1
+E_H_56_M.wav = E_H_59_M.wav,MR / MR,1 / 2,2

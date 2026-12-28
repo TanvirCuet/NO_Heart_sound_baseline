@@ -1,0 +1,21 @@
+Saved before any model was run on real labels. Not publicly registered.
+2026-12-23 17:11:03 UTC
+dc024b3531652083825cc75704b4a6fa5394870d113cf3572fff7664cc0bef6f  analysis_plan.md
+047a3a0915699b61e98d0b21492a76a585342b373e765e544970a8294da4b6af  code_before_first_real_run.ipynb
+
+Exploratory notebook, saved after the main result was known but before any YAMNet score on real labels.
+2026-12-23 18:05:39 UTC
+ee52adb82808cfcf5aa374e51b39a1017a34ca64ba27a154b31a49cc1f794854  code_before_yamnet_run.ipynb
+
+Classical models, saved after all other results were known but before any of these five models was scored on real labels (a random forest had already been scored on the case study).
+2026-12-23 19:45:10 UTC
+cbbd89001ffaa426419ef876536ad5f29b5adf3876f768e1c757f4fd8756c2b4  code_before_classical_models.py
+
+The first launch of the classical models stopped before any score (the notebook overwrote the variable 'name'). Fixed; models and settings unchanged.
+2026-12-23 19:50:25 UTC
+33090d473b7e1c6df76a418b1ee3e6577a4c0dc5e3bfdf1a1c5bfe50107fe067  code_before_classical_models_fixed.py
+
+Change to the plan: on 2026-12-24 the author decided to keep the copied recordings, after all results without them were known. New cleaning switch KEEP_COPIES = True; models and settings unchanged. Saved before the new run.
+2026-12-24 04:46:03 UTC
+ec711a6fd6ab26730e7f78e29078ef8f11ad72bce3aa4a4a3fd12c0708763080  keep_copies/02_main_analysis.ipynb
+57cf4640424a29dfffe6efbc438ad0766527697c9478e9921ba2b7699c4c4ecf  keep_copies/03_pretrained_network_and_other_checks.ipynb
